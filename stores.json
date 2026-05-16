@@ -1,0 +1,129 @@
+{
+  "cache_dir": ".cache",
+  "cache_max_age_seconds": 86400,
+  "respect_robots_txt": true,
+  "robots_cache_max_age_seconds": 86400,
+  "allow_if_robots_unavailable": false,
+  "timeout_seconds": 12,
+  "request_delay_seconds": 0.5,
+  "max_product_pages_per_store": 3,
+  "min_result_score": 0.25,
+  "result_score_window": 0.8,
+  "user_agent": "MetaShopperBoardGameCourseProject/1.0 (+educational single-query scraper)",
+  "stores": [
+    {
+      "name": "Game Nerdz",
+      "base_url": "https://www.gamenerdz.com/",
+      "search_url": "https://www.gamenerdz.com/search.php?search_query={q}",
+      "product_url_patterns": [
+        "gamenerdz\\.com/[a-z0-9][a-z0-9\\-]+$"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_url_templates": [
+        "https://www.gamenerdz.com/{slug}"
+      ],
+      "direct_products": {
+        "wingspan": "https://www.gamenerdz.com/wingspan-2nd-edition-includes-swift-start-pack"
+      },
+      "fixtures": [
+        "data/fixtures/gamenerdz_azul.html",
+        "data/fixtures/gamenerdz_wingspan.html"
+      ]
+    },
+    {
+      "name": "Miniature Market",
+      "base_url": "https://www.miniaturemarket.com/",
+      "search_url": "",
+      "search_note": "Miniature Market search URLs return HTTP 404 to this simple urllib crawler, so this adapter uses configured direct product pages.",
+      "product_url_patterns": [
+        "miniaturemarket\\.com/[a-z0-9\\-]+\\.html$"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_products": {
+        "azul": "https://www.miniaturemarket.com/pbg40020.html",
+        "wingspan": "https://www.miniaturemarket.com/stm910.html"
+      },
+      "fixtures": [
+        "data/fixtures/miniaturemarket_azul.html",
+        "data/fixtures/miniaturemarket_wingspan.html"
+      ]
+    },
+    {
+      "name": "Game On Games",
+      "base_url": "https://gameongames.com/",
+      "search_url": "https://gameongames.com/search?q={q}",
+      "product_url_patterns": [
+        "gameongames\\.com/products/[a-z0-9\\-]+"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_url_templates": [
+        "https://gameongames.com/products/{slug}"
+      ],
+      "fixtures": [
+        "data/fixtures/gameongames_azul.html",
+        "data/fixtures/gameongames_wingspan.html"
+      ]
+    },
+    {
+      "name": "Board Game Barrister",
+      "base_url": "https://store.boardgamebarrister.com/",
+      "search_url": "https://store.boardgamebarrister.com/search.php?search_query={q}",
+      "product_url_patterns": [
+        "store\\.boardgamebarrister\\.com/[a-z0-9\\-]+/"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_url_templates": [
+        "https://store.boardgamebarrister.com/{slug}/"
+      ],
+      "fixtures": [
+        "data/fixtures/boardgamebarrister_azul.html",
+        "data/fixtures/boardgamebarrister_wingspan.html"
+      ]
+    },
+    {
+      "name": "Cardhaus",
+      "base_url": "https://www.cardhaus.com/",
+      "search_url": "https://www.cardhaus.com/search.php?search_query={q}",
+      "product_url_patterns": [
+        "cardhaus\\.com/[a-z0-9\\-]+/"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_products": {
+        "azul": "https://www.cardhaus.com/5211-azul/",
+        "wingspan": "https://www.cardhaus.com/wingspan-revised-edition/"
+      },
+      "fixtures": [
+        "data/fixtures/cardhaus_azul.html",
+        "data/fixtures/cardhaus_wingspan.html"
+      ]
+    },
+    {
+      "name": "Noble Knight",
+      "base_url": "https://www.nobleknight.com/",
+      "search_url": "https://www.nobleknight.com/Search?text={q}",
+      "product_url_patterns": [
+        "nobleknight\\.com/P/[0-9]+/[A-Za-z0-9\\-]+"
+      ],
+      "min_link_score": 0.18,
+      "min_product_score": 0.35,
+      "max_product_pages": 3,
+      "direct_products": {
+        "azul": "https://www.nobleknight.com/P/2147740367/Azul"
+      },
+      "fixtures": [
+        "data/fixtures/nobleknight_azul.html",
+        "data/fixtures/nobleknight_wingspan.html"
+      ]
+    }
+  ]
+}
