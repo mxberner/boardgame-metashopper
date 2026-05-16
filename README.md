@@ -49,11 +49,10 @@ python3 metashopper.py --eval evaluation_queries.tsv --offline
 
 ## Evaluation
 
-The offline evaluation uses local product-page fixtures in `data/fixtures/`:
+The offline evaluation uses local product-page fixtures in `data/fixtures/` for seven queries: `azul`, `wingspan`, `catan`, `terraforming mars`, `ticket to ride`, `root`, and `dune imperium`.
 
 ```bash
 python3 metashopper.py --eval evaluation_queries.tsv --offline
 ```
 
 It reports top-result accuracy and mean absolute price error.
-

@@ -29,7 +29,12 @@
       },
       "fixtures": [
         "data/fixtures/gamenerdz_azul.html",
-        "data/fixtures/gamenerdz_wingspan.html"
+        "data/fixtures/gamenerdz_wingspan.html",
+        "data/fixtures/gamenerdz_catan.html",
+        "data/fixtures/gamenerdz_terraforming_mars.html",
+        "data/fixtures/gamenerdz_ticket_to_ride.html",
+        "data/fixtures/gamenerdz_root.html",
+        "data/fixtures/gamenerdz_dune_imperium.html"
       ]
     },
     {
@@ -49,7 +54,12 @@
       },
       "fixtures": [
         "data/fixtures/miniaturemarket_azul.html",
-        "data/fixtures/miniaturemarket_wingspan.html"
+        "data/fixtures/miniaturemarket_wingspan.html",
+        "data/fixtures/miniaturemarket_catan.html",
+        "data/fixtures/miniaturemarket_terraforming_mars.html",
+        "data/fixtures/miniaturemarket_ticket_to_ride.html",
+        "data/fixtures/miniaturemarket_root.html",
+        "data/fixtures/miniaturemarket_dune_imperium.html"
       ]
     },
     {
@@ -67,7 +77,12 @@
       ],
       "fixtures": [
         "data/fixtures/gameongames_azul.html",
-        "data/fixtures/gameongames_wingspan.html"
+        "data/fixtures/gameongames_wingspan.html",
+        "data/fixtures/gameongames_catan.html",
+        "data/fixtures/gameongames_terraforming_mars.html",
+        "data/fixtures/gameongames_ticket_to_ride.html",
+        "data/fixtures/gameongames_root.html",
+        "data/fixtures/gameongames_dune_imperium.html"
       ]
     },
     {
@@ -85,7 +100,12 @@
       ],
       "fixtures": [
         "data/fixtures/boardgamebarrister_azul.html",
-        "data/fixtures/boardgamebarrister_wingspan.html"
+        "data/fixtures/boardgamebarrister_wingspan.html",
+        "data/fixtures/boardgamebarrister_catan.html",
+        "data/fixtures/boardgamebarrister_terraforming_mars.html",
+        "data/fixtures/boardgamebarrister_ticket_to_ride.html",
+        "data/fixtures/boardgamebarrister_root.html",
+        "data/fixtures/boardgamebarrister_dune_imperium.html"
       ]
     },
     {
@@ -104,7 +124,12 @@
       },
       "fixtures": [
         "data/fixtures/cardhaus_azul.html",
-        "data/fixtures/cardhaus_wingspan.html"
+        "data/fixtures/cardhaus_wingspan.html",
+        "data/fixtures/cardhaus_catan.html",
+        "data/fixtures/cardhaus_terraforming_mars.html",
+        "data/fixtures/cardhaus_ticket_to_ride.html",
+        "data/fixtures/cardhaus_root.html",
+        "data/fixtures/cardhaus_dune_imperium.html"
       ]
     },
     {
@@ -122,7 +147,12 @@
       },
       "fixtures": [
         "data/fixtures/nobleknight_azul.html",
-        "data/fixtures/nobleknight_wingspan.html"
+        "data/fixtures/nobleknight_wingspan.html",
+        "data/fixtures/nobleknight_catan.html",
+        "data/fixtures/nobleknight_terraforming_mars.html",
+        "data/fixtures/nobleknight_ticket_to_ride.html",
+        "data/fixtures/nobleknight_root.html",
+        "data/fixtures/nobleknight_dune_imperium.html"
       ]
     }
   ]
